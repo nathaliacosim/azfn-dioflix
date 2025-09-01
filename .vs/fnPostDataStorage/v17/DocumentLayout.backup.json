@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nathalia Cosim\\playground\\azure\\implementations\\Dioflix-AzFn-Cosmosdb\\fnPostDataStorage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{281C7C8D-7918-44CE-8044-EF1CEA885745}|fnPostDatabase\\fnPostDatabase.csproj|c:\\users\\nathalia cosim\\playground\\azure\\implementations\\dioflix-azfn-cosmosdb\\fnpostdatastorage\\fnpostdatabase\\fnpostdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{281C7C8D-7918-44CE-8044-EF1CEA885745}|fnPostDatabase\\fnPostDatabase.csproj|solutionrelative:fnpostdatabase\\fnpostdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FnPostDatabase.cs",
+              "DocumentMoniker": "C:\\Users\\Nathalia Cosim\\playground\\azure\\implementations\\Dioflix-AzFn-Cosmosdb\\fnPostDataStorage\\fnPostDatabase\\FnPostDatabase.cs",
+              "RelativeDocumentMoniker": "fnPostDatabase\\FnPostDatabase.cs",
+              "ToolTip": "C:\\Users\\Nathalia Cosim\\playground\\azure\\implementations\\Dioflix-AzFn-Cosmosdb\\fnPostDataStorage\\fnPostDatabase\\FnPostDatabase.cs",
+              "RelativeToolTip": "fnPostDatabase\\FnPostDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T20:12:07.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
